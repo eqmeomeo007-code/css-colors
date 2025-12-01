@@ -15,9 +15,9 @@ body {
   place-items: center;
   background: linear-gradient(
     45deg,
-    hsl(0, 100%, 70%) 20%,
-    hsl(240, 100%, 70%) 70%,
-    hsla(0, 50%, 100%, 0.5) 100%
+    hsl(0, 100%, 70%) 15%,
+    hsl(240, 100%, 70%) 70%
+
   );
   background-size: 200% 200%;
 }
@@ -25,7 +25,7 @@ body {
 .card {
   width: min(90vw, 480px);
   padding: 2.5rem 2.75rem;
-  background: rgba(255, 255, 255, 0.5);
+  background: hsla(0, 50%, 100%, 0.5);
   box-shadow: 0 20px 45px rgba(30, 28, 44, 0.25);
   backdrop-filter: blur(6px);
 }
